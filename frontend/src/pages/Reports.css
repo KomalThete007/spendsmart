@@ -1,0 +1,68 @@
+.reports-page { display: flex; flex-direction: column; gap: 24px; }
+
+.page-header { display: flex; align-items: center; justify-content: space-between; }
+.page-header h1 { font-size: 22px; font-weight: 600; color: #1a1a2e; }
+.page-header select {
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 13px;
+  background: #fff;
+  color: #374151;
+  outline: none;
+}
+
+.report-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+
+.rsummary-item {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+.rsummary-label { font-size: 12px; font-weight: 500; color: #6b7280; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 6px; }
+.rsummary-val { font-size: 22px; font-weight: 600; color: #1a1a2e; }
+.rsummary-item.green .rsummary-val { color: #0f6e56; }
+.rsummary-item.red   .rsummary-val { color: #993c1d; }
+.rsummary-item.blue  .rsummary-val { color: #185fa5; }
+
+.reports-charts { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; }
+
+.report-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px;
+}
+.report-card h2 { font-size: 15px; font-weight: 600; color: #1a1a2e; margin-bottom: 18px; }
+
+.doughnut-wrap { max-width: 260px; margin: 0 auto; }
+
+.category-table-wrap {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px;
+}
+.category-table-wrap h2 { font-size: 15px; font-weight: 600; color: #1a1a2e; margin-bottom: 16px; }
+
+.category-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.category-table th {
+  text-align: left;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  border-bottom: 1px solid #e5e7eb;
+}
+.category-table td { padding: 10px 12px; border-bottom: 1px solid #f3f4f6; color: #374151; }
+.category-table tr:last-child td { border-bottom: none; }
+
+.empty-msg { font-size: 14px; color: #9ca3af; }
+.loading { font-size: 14px; color: #6b7280; padding: 20px 0; }
+
+@media (max-width: 768px) {
+  .report-summary  { grid-template-columns: 1fr 1fr; }
+  .reports-charts  { grid-template-columns: 1fr; }
+}

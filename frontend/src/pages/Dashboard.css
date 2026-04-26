@@ -1,0 +1,52 @@
+.dashboard { display: flex; flex-direction: column; gap: 24px; }
+
+.page-header { display: flex; align-items: flex-start; justify-content: space-between; }
+.page-header h1 { font-size: 22px; font-weight: 600; color: #1a1a2e; margin-bottom: 2px; }
+
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+
+.dash-bottom { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; }
+
+.dash-chart-wrap,
+.dash-recent {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.dash-chart-wrap h2,
+.dash-recent h2 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 16px;
+}
+
+.chart-container { max-width: 260px; margin: 0 auto; }
+
+.empty-msg { font-size: 13px; color: #9ca3af; }
+
+.recent-list { list-style: none; display: flex; flex-direction: column; gap: 1px; }
+
+.recent-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+.recent-item:last-child { border-bottom: none; }
+
+.recent-category { font-size: 14px; font-weight: 500; color: #1a1a2e; margin-bottom: 2px; }
+
+.recent-amount { font-size: 14px; font-weight: 600; white-space: nowrap; }
+.recent-amount.income  { color: #0f6e56; }
+.recent-amount.expense { color: #993c1d; }
+
+.loading { color: #6b7280; padding: 2rem; text-align: center; }
+
+@media (max-width: 768px) {
+  .stat-grid  { grid-template-columns: 1fr 1fr; }
+  .dash-bottom { grid-template-columns: 1fr; }
+}

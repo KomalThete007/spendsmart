@@ -1,0 +1,62 @@
+.txn-form { display: flex; flex-direction: column; gap: 14px; }
+
+.txn-type-toggle {
+  display: flex;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  width: fit-content;
+}
+.txn-type-toggle button {
+  padding: 7px 22px;
+  border: none;
+  background: #f9fafb;
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s;
+}
+.txn-type-toggle button.active.expense { background: #faece7; color: #712b13; }
+.txn-type-toggle button.active.income  { background: #e1f5ee; color: #085041; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-group label { font-size: 12px; font-weight: 500; color: #6b7280; }
+.form-group input,
+.form-group select {
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #1a1a2e;
+  outline: none;
+  transition: border 0.15s;
+}
+.form-group input:focus,
+.form-group select:focus { border-color: #185fa5; }
+
+.form-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 4px; }
+
+.btn-primary {
+  padding: 9px 22px;
+  border-radius: 8px;
+  border: none;
+  background: #185fa5;
+  color: #fff;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+.btn-primary:hover:not(:disabled) { background: #0c447c; }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.btn-secondary {
+  padding: 9px 22px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #374151;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+.btn-secondary:hover { background: #f9fafb; }

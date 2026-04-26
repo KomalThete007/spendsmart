@@ -1,0 +1,39 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f7fa;
+  color: #1a1a2e;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+/* Utility classes */
+.text-income  { color: #0f6e56; }
+.text-expense { color: #993c1d; }
+.text-muted   { color: #6b7280; }
+.text-sm      { font-size: 13px; }
+.fw-500       { font-weight: 500; }
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+.badge-income  { background: #e1f5ee; color: #085041; }
+.badge-expense { background: #faece7; color: #712b13; }
